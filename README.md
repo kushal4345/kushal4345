@@ -1,163 +1,214 @@
-# 👋 Hey, I'm Kushal Sharma
+&#x20;\<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Backend+%26+Software+Engineer;Building+Scalable+Backend+Systems;Exploring+AI+%26+Agentic+Systems;Turning+Ideas+Into+Real+Products](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=700\&lines=Backend+%26+Software+Engineer;Building+Scalable+Backend+Systems;Exploring+AI+%26+Agentic+Systems;Turning+Ideas+Into+Real+Products)" alt="Typing SVG" />
-\</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,45:0F172A,100:0369A1&text=KUSHAL%20SHARMA&fontColor=FFFFFF&fontSize=55&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20AI&descAlignY=60&descSize=18&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:020617,45:0F172A,100:0369A1\&text=KUSHAL%20SHARMA\&fontColor=FFFFFF\&fontSize=55\&fontAlignY=38\&desc=SOFTWARE%20ENGINEER%20%7C%20BACKEND%20%7C%20AI\&descAlignY=60\&descSize=18\&animation=fadeIn)" width="100%" />
 
-\<p align="center">
-&#x20; \<a href="[https://kushal-sharma-portfolio.vercel.app/](https://kushal-sharma-portfolio.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0EA5E9?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/kushal-sharma-67378a279](https://www.linkedin.com/in/kushal-sharma-67378a279)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/kushal4345](https://github.com/kushal4345)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://x.com/byte_beat4345](https://x.com/byte_beat4345)">
-&#x20;   \<img src="[https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge\&logo=x\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Scalable+Backend+Systems;Exploring+System+Design+%26+Distributed+Systems;Creating+AI+Powered+Applications;Turning+Ideas+Into+Working+Products](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=20\&duration=2500\&pause=800\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Building+Scalable+Backend+Systems;Exploring+System+Design+%26+Distributed+Systems;Creating+AI+Powered+Applications;Turning+Ideas+Into+Working+Products)" />
+
+\<br/>
+
+\<a href="[https://kushal-sharma-portfolio.vercel.app/](https://kushal-sharma-portfolio.vercel.app/)">\<img src="[https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-38BDF8?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a>
+\<a href="[https://www.linkedin.com/in/kushal-sharma-67378a279](https://www.linkedin.com/in/kushal-sharma-67378a279)">\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+\<a href="[https://github.com/kushal4345](https://github.com/kushal4345)">\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+\<a href="[https://x.com/byte_beat4345](https://x.com/byte_beat4345)">\<img src="[https://img.shields.io/badge/FOLLOW%20ON%20X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/FOLLOW%20ON%20X-000000?style=for-the-badge\&logo=x\&logoColor=white)" />\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=kushal4345&style=for-the-badge&color=0369A1&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=kushal4345\&style=for-the-badge\&color=0369A1\&label=PROFILE+VIEWS)" />
+
+\</div>
 
 ---
 
-## 🚀 About Me
+## `$ whoami`
 
-I'm a Computer Science undergraduate (2023–2027) who enjoys building software that solves real problems.
+```yaml
+name: Kushal Sharma
+degree: B.Tech Computer Science
+graduation: 2027
 
-My primary interests are **Backend Engineering, System Design, Distributed Systems, and AI-powered applications**.
+primary_focus:
+  - Backend Engineering
+  - Software Development
+  - System Design
+  - AI Engineering
 
-- 💻 Building full-stack products with a strong focus on backend architecture.
-- 🏗️ Exploring scalable APIs, database design, concurrency and system design.
-- 🤖 Building AI applications using LLMs, RAG and agentic workflows.
-- 🏆 2-time Hackathon Winner and 1-time Runner-up.
-- 📈 LeetCode Rating: **1780**.
-- 🌱 Currently deepening my knowledge of Java, backend engineering, Docker and Kubernetes.
-- 🤝 Open to software engineering opportunities, collaborations and interesting engineering challenges.
+interests:
+  - Distributed Systems
+  - Database Architecture
+  - API Design
+  - Agentic AI
 
----
+achievements:
+  hackathon_wins: 2
+  hackathon_runner_up: 1
+  leetcode_rating: 1780
 
-## 🏆 Achievements
+philosophy: "Understand the system. Build it right. Make it better."
+```
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Hackathon-2×\_Winner-FFD700?style=for-the-badge&logo=hackthebox&logoColor=black](https://img.shields.io/badge/Hackathon-2×_Winner-FFD700?style=for-the-badge\&logo=hackthebox\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Hackathon-1×\_Runner--up-C0C0C0?style=for-the-badge](https://img.shields.io/badge/Hackathon-1×_Runner--up-C0C0C0?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LeetCode-1780-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-1780-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
-\</p>
+I'm a Computer Science undergraduate passionate about engineering reliable software and building products that solve real-world problems.
 
-- 🥇 Secured first place in competitive hackathon projects.
-- 🥈 Achieved runner-up position in another hackathon.
-- 💡 Built and presented practical software solutions under hackathon constraints.
+I enjoy working across backend systems, database architecture, API development and AI-powered applications.
 
----
+- Building full-stack applications with a strong backend focus.
+- Exploring system design, concurrency and database consistency.
+- Developing AI applications using LLMs, RAG and agentic workflows.
+- Practising Data Structures and Algorithms.
+- Open to software engineering opportunities and meaningful collaborations.
 
-## 💻 Featured Projects
+## `$ ./achievements`
 
-### 1. AutoOps AI — Autonomous DevOps Agent
+\<div align="center">
 
-An AI-powered DevOps project designed to analyze GitHub repositories and assist with development workflows.
+\<img src="[https://img.shields.io/badge/2×-HACKATHON%20WINNER-FFD700?style=for-the-badge](https://img.shields.io/badge/2×-HACKATHON%20WINNER-FFD700?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/1×-RUNNER%20UP-C0C0C0?style=for-the-badge](https://img.shields.io/badge/1×-RUNNER%20UP-C0C0C0?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/1780-LEETCODE%20RATING-FFA116?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/1780-LEETCODE%20RATING-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=white)" />
 
-**Tech:** Node.js, Express, PostgreSQL, Redis, GitHub API, JWT
+\</div>
 
-- Implemented GitHub authentication and repository access.
-- Built access and refresh token authentication.
-- Integrated backend authentication and repository listing workflows.
+**Competitive programming and building**
 
-🔗 [View Repository](https://github.com/kushal4345/Ai-Devops-Agent)
+- Two-time hackathon winner.
+- One-time hackathon runner-up.
+- LeetCode contest rating: 1780.
 
-### 2. NERV AI — AI Mock Interview Platform
+## `$ ls ./featured-projects`
 
-An AI-powered interview platform designed to simulate interviews and provide structured feedback.
+### 01. AutoOps AI — Autonomous DevOps Agent
 
-**Tech:** Next.js, FastAPI, PostgreSQL, Redis, LangGraph
+An AI-powered DevOps project focused on automating GitHub repository workflows.
+
+**Technologies:** Node.js · Express · PostgreSQL · Redis · JWT · GitHub API
+
+- GitHub authentication and repository integration.
+- Access and refresh token authentication.
+- Backend repository listing workflow.
+
+[Explore the repository →](https://github.com/kushal4345/Ai-Devops-Agent)
+
+### 02. NERV AI — AI Mock Interview Platform
+
+An AI-powered interview platform designed to simulate interviews and provide structured candidate feedback.
+
+**Technologies:** Next.js · FastAPI · PostgreSQL · Redis · LangGraph
 
 - AI-driven interview generation and evaluation.
 - Adaptive interview workflows.
-- Structured feedback to identify skill gaps.
+- Structured feedback and skill-gap analysis.
 
-🔗 [Try Live Project](https://nerv-theta.vercel.app/)
+[Try the live application →](https://nerv-theta.vercel.app/)
 
-### 3. Hybrid AI Tutor
+### 03. Hybrid AI Tutor
 
-An AI-powered learning application focused on interactive and personalized learning experiences.
+An AI-powered learning application exploring personalized learning and intelligent assistance.
 
-**Tech:** Python, AI/LLMs, Retrieval-Augmented Generation
+**Technologies:** Python · LLMs · RAG
 
-🔗 [View Repository](https://github.com/kushal4345/Hybrid-Ai-tutor)
+[Explore the repository →](https://github.com/kushal4345/Hybrid-Ai-tutor)
 
----
+### 04. Event Ticket Booking System
 
-## 🛠️ Technical Skills
+A backend-focused ticket booking application developed with attention to business rules, database consistency and test-driven development.
 
-### Languages
+**Technologies:** Node.js · TypeScript · Express · PostgreSQL · Prisma · React
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,javascript,typescript,go,sql](https://skillicons.dev/icons?i=java,python,javascript,typescript,go,sql)" />
-\</p>
-
-### Backend & Databases
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,postgres,mongodb,redis,prisma](https://skillicons.dev/icons?i=nodejs,express,fastapi,spring,postgres,mongodb,redis,prisma)" />
-\</p>
-
-### Frontend
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind)" />
-\</p>
-
-### AI & Machine Learning
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge\&logo=chainlink\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/RAG-0F766E?style=for-the-badge](https://img.shields.io/badge/RAG-0F766E?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge](https://img.shields.io/badge/LangGraph-2563EB?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Vector_Databases-7C3AED?style=for-the-badge](https://img.shields.io/badge/Vector_Databases-7C3AED?style=for-the-badge)" />
-\</p>
-
-### Cloud & Developer Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,kubernetes,azure,aws,postman,linux](https://skillicons.dev/icons?i=git,github,docker,kubernetes,azure,aws,postman,linux)" />
-\</p>
+[Explore my repositories →](https://github.com/kushal4345?tab=repositories)
 
 ---
 
-## 📊 GitHub Statistics
+## `$ cat ./tech-stack`
 
-\<p align="center">
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=kushal4345&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kushal4345\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kushal4345&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kushal4345\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+\<div align="center">
 
-\<p align="center">   \<img width="70%" src="[https://streak-stats.demolab.com?user=kushal4345&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kushal4345\&theme=tokyonight\&hide_border=true)" /> \</p>
+**LANGUAGES**
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=kushal4345&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=kushal4345\&theme=tokyo-night\&hide_border=true)" /> \</p>
+\<img src="[https://skillicons.dev/icons?i=java,python,javascript,typescript,go&theme=dark](https://skillicons.dev/icons?i=java,python,javascript,typescript,go\&theme=dark)" />
+
+\<br/>\<br/>
+
+**BACKEND & DATABASES**
+
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,redis,prisma&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi,postgres,mongodb,redis,prisma\&theme=dark)" />
+
+\<br/>\<br/>
+
+**FRONTEND**
+
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind\&theme=dark)" />
+
+\<br/>\<br/>
+
+**AI & DEVELOPER TOOLS**
+
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,kubernetes,azure,aws,postman,linux&theme=dark](https://skillicons.dev/icons?i=git,github,docker,kubernetes,azure,aws,postman,linux\&theme=dark)" />
+
+\<br/>\<br/>
+
+\<img src="[https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=chainlink&logoColor=white](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square\&logo=chainlink\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/LangGraph-2563EB?style=flat-square](https://img.shields.io/badge/LangGraph-2563EB?style=flat-square)" /> \<img src="[https://img.shields.io/badge/RAG-0F766E?style=flat-square](https://img.shields.io/badge/RAG-0F766E?style=flat-square)" /> \<img src="[https://img.shields.io/badge/FAISS-0099CC?style=flat-square](https://img.shields.io/badge/FAISS-0099CC?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Pinecone-0070F3?style=flat-square](https://img.shields.io/badge/Pinecone-0070F3?style=flat-square)" />
+
+\</div>
 
 ---
 
-## 🧠 What I'm Currently Working On
+## `$ git log --github-activity`
 
-- Strengthening backend engineering and system design fundamentals.
-- Building reliable APIs and transaction-safe applications.
-- Exploring agentic AI and practical LLM integrations.
-- Improving problem-solving through Data Structures and Algorithms.
+\<div align="center">
+
+### Contribution Activity
+
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=kushal4345&bg_color=020617&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=My%20GitHub%20Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=kushal4345\&bg_color=020617\&color=38BDF8\&line=0EA5E9\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=My%20GitHub%20Contribution%20Activity)" width="100%" />
+
+### Contribution Snake
+
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/kushal4345/kushal4345/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/kushal4345/kushal4345/output/github-contribution-grid-snake-dark.svg)">
+&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/kushal4345/kushal4345/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/kushal4345/kushal4345/output/github-contribution-grid-snake.svg)">
+&#x20; \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/kushal4345/kushal4345/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/kushal4345/kushal4345/output/github-contribution-grid-snake.svg)" width="100%">
+\</picture>
+
+\</div>
 
 ---
 
-## 🤝 Let's Connect
+## `$ ./github-stats`
 
-I'm always interested in connecting with developers, engineers and people building interesting products.
+\<div align="center">
 
-\<p align="center">
-&#x20; \<a href="[https://kushal-sharma-portfolio.vercel.app/](https://kushal-sharma-portfolio.vercel.app/)">Portfolio\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/kushal-sharma-67378a279](https://www.linkedin.com/in/kushal-sharma-67378a279)">LinkedIn\</a> •
-&#x20; \<a href="[https://github.com/kushal4345](https://github.com/kushal4345)">GitHub\</a> •
-&#x20; \<a href="[https://x.com/byte_beat4345](https://x.com/byte_beat4345)">X\</a>
-\</p>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=kushal4345&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github](https://github-readme-stats.vercel.app/api?username=kushal4345\&show_icons=true\&hide_border=true\&bg_color=020617\&title_color=38BDF8\&icon_color=38BDF8\&text_color=CBD5E1\&rank_icon=github)" />
 
-\<p align="center">   \<i>"Build things that solve real problems. Understand what you build. Keep getting better."\</i> \</p>
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kushal4345&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1](https://github-readme-stats.vercel.app/api/top-langs/?username=kushal4345\&layout=compact\&hide_border=true\&bg_color=020617\&title_color=38BDF8\&text_color=CBD5E1)" />
 
-\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=kushal4345&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=kushal4345\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views" /> \</p>
+\<br/>
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=kushal4345&theme=tokyonight&hide_border=true&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=kushal4345\&theme=tokyonight\&hide_border=true\&ring=38BDF8\&fire=0EA5E9\&currStreakLabel=38BDF8)" />
+
+\</div>
+
+---
+
+## `$ cat ./current-focus`
+
+```text
+01  Backend Engineering & API Architecture
+02  System Design & Database Internals
+03  Agentic AI & LLM Applications
+04  Data Structures & Algorithms
+05  Docker, Kubernetes & Cloud Infrastructure
+```
+
+---
+
+\<div align="center">
+
+### LET'S BUILD SOMETHING MEANINGFUL.
+
+\<a href="[https://kushal-sharma-portfolio.vercel.app/](https://kushal-sharma-portfolio.vercel.app/)">Portfolio\</a> •
+\<a href="[https://www.linkedin.com/in/kushal-sharma-67378a279](https://www.linkedin.com/in/kushal-sharma-67378a279)">LinkedIn\</a> •
+\<a href="[https://github.com/kushal4345](https://github.com/kushal4345)">GitHub\</a> •
+\<a href="[https://x.com/byte_beat4345](https://x.com/byte_beat4345)">X\</a>
+
+\<br/>\<br/>
+
+\<i>"The best way to understand a system is to build one."\</i>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0369A1,100:020617&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0369A1,100:020617\&height=120\&section=footer)" width="100%" />
+
+\</div>
