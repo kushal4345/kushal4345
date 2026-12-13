@@ -48,10 +48,8 @@ I'm a Computer Science undergraduate who likes knowing how systems work undernea
 <img src="./assets/stats.svg" alt="GitHub statistics" width="49%">
 <img src="./assets/streak.svg" alt="Contribution streak" width="49%">
 <img src="./assets/languages.svg" alt="Most used languages" width="49%">
-<img src="./assets/leetcode.svg" alt="LeetCode statistics" width="49%">
 
 <img src="./assets/activity.svg" alt="Weekly contribution graph" width="100%">
-<img src="./assets/rating.svg" alt="LeetCode contest rating graph" width="100%">
 <img src="./assets/snake.svg" alt="Snake eating the contribution calendar" width="100%">
 
 </div>
