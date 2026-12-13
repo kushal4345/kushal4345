@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220"><style>.f{stroke-dasharray:6 8;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-14}}.p{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="0.5" y="0.5" width="999" height="219" rx="12" fill="#050b18" stroke="#17304f" /><text x="24" y="36" font-size="18" fill="#38bdf8" font-weight="700" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" >Contribution activity, weekly</text><polygon points="30,200 30.0,188.8 48.1,194.4 66.2,200.0 84.2,200.0 102.3,200.0 120.4,200.0 138.5,200.0 156.5,194.4 174.6,200.0 192.7,110.4 210.8,166.4 228.8,188.8 246.9,194.4 265.0,183.2 283.1,200.0 301.2,194.4 319.2,188.8 337.3,200.0 355.4,200.0 373.5,200.0 391.5,200.0 409.6,200.0 427.7,200.0 445.8,177.6 463.8,200.0 481.9,188.8 500.0,200.0 518.1,188.8 536.2,200.0 554.2,200.0 572.3,200.0 590.4,200.0 608.5,155.2 626.5,172.0 644.6,127.2 662.7,132.8 680.8,194.4 698.8,177.6 716.9,200.0 735.0,194.4 753.1,200.0 771.2,194.4 789.2,194.4 807.3,155.2 825.4,149.6 843.5,200.0 861.5,200.0 879.6,200.0 897.7,194.4 915.8,200.0 933.8,188.8 951.9,160.8 970.0,60.0 970,200" fill="#2563eb" opacity=".25"/><polyline points="30.0,188.8 48.1,194.4 66.2,200.0 84.2,200.0 102.3,200.0 120.4,200.0 138.5,200.0 156.5,194.4 174.6,200.0 192.7,110.4 210.8,166.4 228.8,188.8 246.9,194.4 265.0,183.2 283.1,200.0 301.2,194.4 319.2,188.8 337.3,200.0 355.4,200.0 373.5,200.0 391.5,200.0 409.6,200.0 427.7,200.0 445.8,177.6 463.8,200.0 481.9,188.8 500.0,200.0 518.1,188.8 536.2,200.0 554.2,200.0 572.3,200.0 590.4,200.0 608.5,155.2 626.5,172.0 644.6,127.2 662.7,132.8 680.8,194.4 698.8,177.6 716.9,200.0 735.0,194.4 753.1,200.0 771.2,194.4 789.2,194.4 807.3,155.2 825.4,149.6 843.5,200.0 861.5,200.0 879.6,200.0 897.7,194.4 915.8,200.0 933.8,188.8 951.9,160.8 970.0,60.0" fill="none" stroke="#38bdf8" stroke-width="2"/><text x="970" y="36" font-size="13" fill="#8aa4c4" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" text-anchor="end">peak 25</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230"><defs>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#030712"/>
+    <stop offset="100%" stop-color="#071226"/>
+  </linearGradient>
+  <radialGradient id="orbA" cx="85%" cy="15%" r="55%">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="orbB" cx="12%" cy="88%" r="48%">
+    <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="topBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.42"/>
+    <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
+  </linearGradient>
+  <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1" fill="#1e3a5f" fill-opacity="0.45"/>
+  </pattern>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3.5" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="cardClip"><rect x="0.5" y="0.5" width="999" height="229" rx="16"/></clipPath>
+</defs><style>.flow{stroke-dasharray:7 9;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-16}}.pulse{animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}.beam{stroke-dasharray:120 500;animation:beam 4.5s ease-in-out infinite}@keyframes beam{0%{stroke-dashoffset:200}100%{stroke-dashoffset:-420}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><g clip-path="url(#cardClip)"><rect width="1000" height="230" fill="url(#bgGrad)"/><rect width="1000" height="230" fill="url(#dotGrid)"/><rect width="1000" height="230" fill="url(#orbA)"/><rect width="1000" height="230" fill="url(#orbB)"/><rect x="0" y="0" width="1000" height="2" fill="url(#topBeam)"/></g><rect x="0.5" y="0.5" width="999" height="229" rx="16" fill="none" stroke="#24477a" stroke-width="1"/><text x="24" y="40" font-size="16" fill="#38bdf8" font-weight="700" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" >Contribution Activity · Weekly</text><rect x="24" y="62" width="952" height="144" rx="12" fill="#071225" stroke="#162b4d" /><circle cx="44" cy="96" r="4.5" fill="#38bdf8" class="pulse"/><text x="58" y="100" font-size="13" fill="#94a3b8" font-weight="400" font-family="'Segoe UI',Ubuntu,-apple-system,BlinkMacSystemFont,Arial,sans-serif" >Awaiting first GitHub Actions sync.</text><text x="44" y="132" font-size="11.5" fill="#64748b" font-weight="400" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" >Workflow: .github/workflows/profile.yml (runs every 12h)</text></svg>

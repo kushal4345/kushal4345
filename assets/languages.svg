@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="490" height="200" viewBox="0 0 490 200"><style>.f{stroke-dasharray:6 8;animation:f 1s linear infinite}@keyframes f{to{stroke-dashoffset:-14}}.p{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.35}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="0.5" y="0.5" width="489" height="199" rx="12" fill="#050b18" stroke="#17304f" /><text x="24" y="36" font-size="18" fill="#38bdf8" font-weight="700" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" >Most used languages</text><text x="24" y="71" font-size="13" fill="#e6f1ff" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" >TypeScript</text><rect x="150" y="62" width="126" height="10" rx="5" fill="#3178c6"/><text x="466" y="71" font-size="12" fill="#8aa4c4" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" text-anchor="end">51%</text><text x="24" y="94" font-size="13" fill="#e6f1ff" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" >JavaScript</text><rect x="150" y="85" width="60" height="10" rx="5" fill="#f1e05a"/><text x="466" y="94" font-size="12" fill="#8aa4c4" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" text-anchor="end">24%</text><text x="24" y="117" font-size="13" fill="#e6f1ff" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" >Python</text><rect x="150" y="108" width="21" height="10" rx="5" fill="#3572A5"/><text x="466" y="117" font-size="12" fill="#8aa4c4" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" text-anchor="end">9%</text><text x="24" y="140" font-size="13" fill="#e6f1ff" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" >CSS</text><rect x="150" y="131" width="21" height="10" rx="5" fill="#663399"/><text x="466" y="140" font-size="12" fill="#8aa4c4" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" text-anchor="end">8%</text><text x="24" y="163" font-size="13" fill="#e6f1ff" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" >HTML</text><rect x="150" y="154" width="13" height="10" rx="5" fill="#e34c26"/><text x="466" y="163" font-size="12" fill="#8aa4c4" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" text-anchor="end">5%</text><text x="24" y="186" font-size="13" fill="#e6f1ff" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" >Java</text><rect x="150" y="177" width="8" height="10" rx="5" fill="#b07219"/><text x="466" y="186" font-size="12" fill="#8aa4c4" font-weight="400" font-family="'Segoe UI',Ubuntu,Arial,sans-serif" text-anchor="end">3%</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="220" viewBox="0 0 490 220"><defs>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#030712"/>
+    <stop offset="100%" stop-color="#071226"/>
+  </linearGradient>
+  <radialGradient id="orbA" cx="85%" cy="15%" r="55%">
+    <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.16"/>
+    <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="orbB" cx="12%" cy="88%" r="48%">
+    <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="topBeam" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#fbbf24" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#fbbf24" stop-opacity="0.9"/>
+    <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.42"/>
+    <stop offset="100%" stop-color="#fbbf24" stop-opacity="0.02"/>
+  </linearGradient>
+  <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1" fill="#1e3a5f" fill-opacity="0.45"/>
+  </pattern>
+  <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3.5" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <clipPath id="cardClip"><rect x="0.5" y="0.5" width="489" height="219" rx="16"/></clipPath>
+</defs><style>.flow{stroke-dasharray:7 9;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-16}}.pulse{animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}.beam{stroke-dasharray:120 500;animation:beam 4.5s ease-in-out infinite}@keyframes beam{0%{stroke-dashoffset:200}100%{stroke-dashoffset:-420}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><g clip-path="url(#cardClip)"><rect width="490" height="220" fill="url(#bgGrad)"/><rect width="490" height="220" fill="url(#dotGrid)"/><rect width="490" height="220" fill="url(#orbA)"/><rect width="490" height="220" fill="url(#orbB)"/><rect x="0" y="0" width="490" height="2" fill="url(#topBeam)"/></g><rect x="0.5" y="0.5" width="489" height="219" rx="16" fill="none" stroke="#24477a" stroke-width="1"/><text x="24" y="40" font-size="16" fill="#fbbf24" font-weight="700" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" >Most Used Languages</text><rect x="24" y="62" width="442" height="134" rx="12" fill="#071225" stroke="#162b4d" /><circle cx="44" cy="96" r="4.5" fill="#fbbf24" class="pulse"/><text x="58" y="100" font-size="13" fill="#94a3b8" font-weight="400" font-family="'Segoe UI',Ubuntu,-apple-system,BlinkMacSystemFont,Arial,sans-serif" >Awaiting first GitHub Actions sync.</text><text x="44" y="132" font-size="11.5" fill="#64748b" font-weight="400" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" >Workflow: .github/workflows/profile.yml (runs every 12h)</text></svg>
