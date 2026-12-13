@@ -4,9 +4,9 @@
 
 <br>
 
-<a href="https://kushal-sharma-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0a162b?style=for-the-badge&logo=vercel&logoColor=38bdf8" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/kushal-sharma-67378a279"><img src="https://img.shields.io/badge/LinkedIn-0a162b?style=for-the-badge&logo=linkedin&logoColor=38bdf8" alt="LinkedIn"></a>
-<a href="https://x.com/byte_beat4345"><img src="https://img.shields.io/badge/X-0a162b?style=for-the-badge&logo=x&logoColor=38bdf8" alt="X"></a>
+<a href="https://kushal-sharma-portfolio.vercel.app/"><img src="./assets/link_portfolio.svg" alt="Portfolio — kushal-sharma-portfolio.vercel.app" width="32.5%"></a>
+<a href="https://www.linkedin.com/in/kushal-sharma-67378a279"><img src="./assets/link_linkedin.svg" alt="LinkedIn — in/kushal-sharma-67378a279" width="32.5%"></a>
+<a href="https://x.com/byte_beat4345"><img src="./assets/link_x.svg" alt="X — @byte_beat4345" width="32.5%"></a>
 
 <br>
 

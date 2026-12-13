@@ -56,25 +56,30 @@ def save(name, w, h, body, accent=CY, grid=True):
     <stop offset="0%" stop-color="{BG0}"/>
     <stop offset="100%" stop-color="{BG1}"/>
   </linearGradient>
+  <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="65%" stop-color="#e0f2fe"/>
+    <stop offset="100%" stop-color="{CY}"/>
+  </linearGradient>
   <radialGradient id="orbA" cx="85%" cy="15%" r="55%">
-    <stop offset="0%" stop-color="{accent}" stop-opacity="0.16"/>
+    <stop offset="0%" stop-color="{accent}" stop-opacity="0.18"/>
     <stop offset="100%" stop-color="{accent}" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="orbB" cx="12%" cy="88%" r="48%">
-    <stop offset="0%" stop-color="{BL}" stop-opacity="0.12"/>
+    <stop offset="0%" stop-color="{BL}" stop-opacity="0.13"/>
     <stop offset="100%" stop-color="{BL}" stop-opacity="0"/>
   </radialGradient>
   <linearGradient id="topBeam" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="{accent}" stop-opacity="0"/>
-    <stop offset="50%" stop-color="{accent}" stop-opacity="0.9"/>
+    <stop offset="50%" stop-color="{accent}" stop-opacity="0.95"/>
     <stop offset="100%" stop-color="{accent}" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-    <stop offset="0%" stop-color="{accent}" stop-opacity="0.42"/>
+    <stop offset="0%" stop-color="{accent}" stop-opacity="0.45"/>
     <stop offset="100%" stop-color="{accent}" stop-opacity="0.02"/>
   </linearGradient>
   <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
-    <circle cx="1.5" cy="1.5" r="1" fill="#1e3a5f" fill-opacity="0.45"/>
+    <circle cx="1.5" cy="1.5" r="1" fill="#1e3a5f" fill-opacity="0.48"/>
   </pattern>
   <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
     <feGaussianBlur stdDeviation="3.5" result="blur"/>
@@ -88,8 +93,6 @@ def save(name, w, h, body, accent=CY, grid=True):
         "@keyframes flow{to{stroke-dashoffset:-16}}"
         ".pulse{animation:pulse 2.6s ease-in-out infinite}"
         "@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}"
-        ".beam{stroke-dasharray:120 500;animation:beam 4.5s ease-in-out infinite}"
-        "@keyframes beam{0%{stroke-dashoffset:200}100%{stroke-dashoffset:-420}}"
         "@media(prefers-reduced-motion:reduce){*{animation:none!important}}"
         "</style>"
     )
@@ -112,41 +115,45 @@ def save(name, w, h, body, accent=CY, grid=True):
 
 def hero():
     b = ""
+    # Decorative concentric radar rings on top-right
+    b += f'<circle cx="940" cy="70" r="110" fill="none" stroke="{CY}" stroke-opacity="0.06" stroke-width="1"/>'
+    b += f'<circle cx="940" cy="70" r="72" fill="none" stroke="{CY}" stroke-opacity="0.08" stroke-width="1" stroke-dasharray="4 6"/>'
+
     # Top telemetry / terminal bar
-    b += box(24, 18, 952, 34, rx=10, stroke=LINE, fill="#060f20", extra='fill-opacity="0.88"')
+    b += box(24, 18, 952, 34, rx=10, stroke=LINE, fill="#060f20", extra='fill-opacity="0.9"')
     for idx, col in enumerate((RD, GD, EM)):
-        b += f'<circle cx="{44 + idx*16}" cy="35" r="4.5" fill="{col}" fill-opacity="0.85"/>'
+        b += f'<circle cx="{44 + idx*16}" cy="35" r="4.5" fill="{col}" fill-opacity="0.88"/>'
     b += t(104, 39, "kushal4345@prod:~/systems  ·  architecture-telemetry", 12, DIM, 500, MONO)
-    # Live status pill
-    b += box(774, 23, 190, 24, rx=12, stroke=EM, fill="#06281e", extra='stroke-opacity="0.55"')
+    b += box(774, 23, 190, 24, rx=12, stroke=EM, fill="#06281e", extra='stroke-opacity="0.6"')
     b += f'<circle cx="790" cy="35" r="4" fill="{EM}" filter="url(#glow)" class="pulse"/>'
     b += t(802, 39, "OPEN TO SWE / AI ROLES", 10.5, EM, 700, MONO)
 
     # Main identity
-    b += t(32, 114, "Kushal Sharma", 50, TXT, 800)
-    b += t(34, 146, "Software Engineer   ·   Backend Developer   ·   AI Engineer", 17.5, CY, 600)
-    b += t(34, 174, "// Understand the system. Build it right. Make it better.", 13.5, DIM, 400, MONO)
+    b += t(32, 114, "Kushal Sharma", 52, "url(#titleGrad)", 800)
+    b += t(34, 147, "Software Engineer   ·   Backend Developer   ·   AI Engineer", 17.5, CY, 600)
+    b += t(34, 175, "// Understand the system. Build it right. Make it better.", 13.5, DIM, 400, MONO)
 
     # Right-side credential card
-    b += box(652, 74, 324, 108, rx=12, stroke=LINE_HI, fill="#08142a", extra='fill-opacity="0.85"')
-    b += t(672, 99, "CREDENTIALS", 10.5, CY, 700, MONO, 'letter-spacing="1.2"')
-    b += t(672, 125, "B.Tech CSE · GL Bajaj (2027)", 13.5, TXT, 600)
-    b += t(672, 149, "Microsoft Learn Student Ambassador", 13, VI, 600)
-    b += t(672, 170, "System Design · Distributed Backends · Agents", 11.5, MUTED, 400, MONO)
+    b += box(646, 72, 330, 112, rx=12, stroke=LINE_HI, fill="#08142a", extra='fill-opacity="0.88"')
+    b += f'<rect x="646" y="88" width="3" height="80" rx="1.5" fill="{VI}"/>'
+    b += t(666, 97, "SYSTEM PROFILE", 10.5, CY, 700, MONO, 'letter-spacing="1.2"')
+    b += t(666, 123, "B.Tech CSE · GL Bajaj (Class of 2027)", 13.5, TXT, 600)
+    b += t(666, 146, "Microsoft Learn Student Ambassador", 13, VI, 600)
+    b += t(666, 168, "APIs · Databases · Concurrency · Agents", 11.5, MUTED, 400, MONO)
 
     # Architecture flow panel
-    b += box(24, 200, 952, 126, rx=14, stroke=LINE, fill="#050d1d", extra='fill-opacity="0.82"')
+    b += box(24, 200, 952, 132, rx=14, stroke=LINE, fill="#050d1d", extra='fill-opacity="0.85"')
     b += t(42, 222, "RUNTIME REQUEST PIPELINE", 10.5, MUTED, 700, MONO, 'letter-spacing="1.4"')
     b += t(958, 222, "LATENCY-AWARE · RATE-LIMITED · STATEFUL", 10.5, MUTED, 500, MONO, 'text-anchor="end"')
 
     nodes = [
-        ("Client", "HTTPS / Edge", 42, LINE_HI, DIM),
-        ("REST API", "Express / FastAPI", 228, LINE_HI, CY),
-        ("Auth / JWT", "Rate Limiter", 414, LINE_HI, GD),
-        ("LangGraph", "AI Agent Core", 600, CY, CY),
-        ("Postgres + Redis", "State & Cache", 786, EM, EM),
+        ("Client", "HTTPS / Edge", "TLS 1.3", 42, LINE_HI, DIM),
+        ("REST API", "Express / FastAPI", "p95 <25ms", 228, LINE_HI, CY),
+        ("Auth / JWT", "Rate Limiter", "HS256", 414, LINE_HI, GD),
+        ("LangGraph", "AI Agent Core", "STATEFUL", 600, CY, CY),
+        ("Postgres + Redis", "State & Cache", "ACID + KV", 786, EM, EM),
     ]
-    path = "M120 272 H876"
+    path = "M120 274 H876"
     b += f'<path d="{path}" stroke="{LINE_HI}" stroke-width="4" fill="none" stroke-linecap="round"/>'
     b += f'<path d="{path}" class="flow" stroke="{CY}" stroke-width="2" fill="none"/>'
     for i in range(5):
@@ -156,20 +163,66 @@ def hero():
             f"</circle>"
         )
 
-    for idx, (label, sub, x, border, accent_col) in enumerate(nodes):
+    for idx, (label, sub, meta, x, border, accent_col) in enumerate(nodes):
         is_agent = idx == 3
         fill_c = "#0c2240" if is_agent else "#0a1730"
         extra_box = 'filter="url(#glow)"' if is_agent else ""
-        b += box(x, 240, 172, 64, rx=11, stroke=border, fill=fill_c, extra=extra_box)
-        b += f'<circle cx="{x+16}" cy="259" r="3.5" fill="{accent_col}"' + (' class="pulse"' if is_agent else "") + "/>"
-        b += t(x + 28, 263, label, 13.5, TXT, 700, MONO)
-        b += t(x + 16, 286, sub, 11, DIM, 400, SANS)
+        b += box(x, 238, 172, 74, rx=11, stroke=border, fill=fill_c, extra=extra_box)
+        b += f'<circle cx="{x+16}" cy="256" r="3.5" fill="{accent_col}"' + (' class="pulse"' if is_agent else "") + "/>"
+        b += t(x + 28, 260, label, 13.5, TXT, 700, MONO)
+        b += t(x + 16, 281, sub, 11, DIM, 400, SANS)
+        b += t(x + 16, 300, meta, 9.5, accent_col, 700, MONO, 'letter-spacing="0.6"')
 
-    b += t(500, 346, "SYSTEMS  ·  APIs  ·  CONCURRENCY  ·  AGENTIC AI", 11.5, DIM, 600, MONO, 'text-anchor="middle" letter-spacing="1.5" class="pulse"')
-    save("hero", 1000, 362, b, accent=CY)
+    b += t(500, 352, "SYSTEMS  ·  APIs  ·  CONCURRENCY  ·  AGENTIC AI", 11.5, DIM, 600, MONO, 'text-anchor="middle" letter-spacing="1.5" class="pulse"')
+    save("hero", 1000, 368, b, accent=CY)
+
+
+def social_cards():
+    # 1. Portfolio card with custom glowing globe/window vector logo
+    p_icon = f"""<g transform="translate(22, 20)">
+      <rect x="0" y="0" width="44" height="44" rx="12" fill="#07223d" stroke="{CY}" stroke-opacity="0.6"/>
+      <circle cx="22" cy="22" r="11" fill="none" stroke="{CY}" stroke-width="1.8"/>
+      <ellipse cx="22" cy="22" rx="5" ry="11" fill="none" stroke="{CY}" stroke-width="1.4"/>
+      <line x1="11" y1="22" x2="33" y2="22" stroke="{CY}" stroke-width="1.4"/>
+    </g>"""
+    b = p_icon + t(80, 38, "Portfolio", 17, TXT, 800) + t(80, 57, "kushal-sharma-portfolio.vercel.app", 11, CY, 500, MONO)
+    b += t(304, 48, "↗", 18, CY, 700, SANS, 'class="pulse"')
+    save("link_portfolio", 326, 84, b, accent=CY)
+
+    # 2. LinkedIn card with authentic LinkedIn 'in' vector logo
+    li_col = "#38bdf8"
+    li_icon = f"""<g transform="translate(22, 20)">
+      <rect x="0" y="0" width="44" height="44" rx="12" fill="#0a66c2"/>
+      <circle cx="14.5" cy="14.5" r="2.6" fill="#ffffff"/>
+      <rect x="12.2" y="19.5" width="4.6" height="13.5" rx="1" fill="#ffffff"/>
+      <path d="M20.5 19.5 h4.4 v2.0 c0.8-1.3 2.3-2.3 4.4-2.3 c3.4 0 5.2 2.1 5.2 5.9 v7.9 h-4.6 v-7.1 c0-1.9-0.8-3.0-2.4-3.0 c-1.5 0-2.4 1.0-2.4 3.0 v7.1 h-4.6 z" fill="#ffffff"/>
+    </g>"""
+    b = li_icon + t(80, 38, "LinkedIn", 17, TXT, 800) + t(80, 57, "in/kushal-sharma-67378a279", 11, "#60a5fa", 500, MONO)
+    b += t(304, 48, "↗", 18, "#60a5fa", 700, SANS, 'class="pulse"')
+    save("link_linkedin", 326, 84, b, accent=BL)
+
+    # 3. X card with authentic X vector logo
+    x_icon = f"""<g transform="translate(22, 20)">
+      <rect x="0" y="0" width="44" height="44" rx="12" fill="#0f172a" stroke="#475569" stroke-opacity="0.8"/>
+      <path d="M13 12 h4.2 l5.2 7.4 l6.2-7.4 h2.6 l-7.6 9.1 l8.1 11.4 h-4.2 l-5.6-7.9 l-6.6 7.9 h-2.6 l8.0-9.6 z" fill="#f8fafc"/>
+    </g>"""
+    b = x_icon + t(80, 38, "X / Twitter", 17, TXT, 800) + t(80, 57, "@byte_beat4345", 11, DIM, 500, MONO)
+    b += t(304, 48, "↗", 18, TXT, 700, SANS, 'class="pulse"')
+    save("link_x", 326, 84, b, accent=VI)
 
 
 def achievements():
+    # Custom crisp 16x16 vector icons for each achievement
+    icons = [
+        # Trophy
+        lambda x, y, c: f'<path d="M{x} {y+2} h10 v4 a5 5 0 0 1 -10 0 z M{x+5} {y+11} v4 M{x+2} {y+15} h6" fill="none" stroke="{c}" stroke-width="1.6" stroke-linecap="round"/>',
+        # Medal
+        lambda x, y, c: f'<circle cx="{x+5}" cy="{y+9}" r="5" fill="none" stroke="{c}" stroke-width="1.6"/><path d="M{x+2} {y+1} l3 4 l3-4" fill="none" stroke="{c}" stroke-width="1.6" stroke-linecap="round"/>',
+        # Code brackets
+        lambda x, y, c: f'<path d="M{x+3} {y+4} l-4 4 l4 4 M{x+8} {y+4} l4 4 l-4 4" fill="none" stroke="{c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>',
+        # Diamond / Star
+        lambda x, y, c: f'<polygon points="{x+5},{y+1} {x+10},{y+8} {x+5},{y+15} {x},{y+8}" fill="none" stroke="{c}" stroke-width="1.6" stroke-linejoin="round"/>',
+    ]
     items = [
         ("2×", "Hackathon Winner", "First-place product & engineering builds", GD),
         ("1×", "Hackathon Runner-Up", "Rapid prototyping under pressure", "#e2e8f0"),
@@ -179,13 +232,13 @@ def achievements():
     b = ""
     for i, (num, title, sub, col) in enumerate(items):
         x = 18 + i * 244
-        b += box(x, 16, 232, 108, rx=14, stroke=LINE_HI, fill="#09152b")
+        b += box(x, 16, 232, 112, rx=14, stroke=LINE_HI, fill="#09152b")
         b += f'<rect x="{x+16}" y="16" width="200" height="3" rx="1.5" fill="{col}"/>'
-        b += f'<circle cx="{x+28}" cy="44" r="5" fill="{col}" fill-opacity="0.25" stroke="{col}" stroke-width="1.5"/>'
-        b += t(x + 42, 48, title.upper(), 10.5, col, 700, MONO, 'letter-spacing="0.8"')
+        b += icons[i](x + 22, 34, col)
+        b += t(x + 42, 46, title.upper(), 10.5, col, 700, MONO, 'letter-spacing="0.8"')
         b += t(x + 22, 92, num, 34, TXT, 800, SANS, 'class="pulse"')
-        b += t(x + 22, 112, sub, 11, DIM, 400)
-    save("achievements", 1000, 140, b, accent=GD)
+        b += t(x + 22, 114, sub, 11, DIM, 400)
+    save("achievements", 1000, 144, b, accent=GD)
 
 
 def projects():
@@ -203,6 +256,7 @@ def projects():
                 "Automated welcome email pipeline",
             ],
             ["Node.js", "Express", "Postgres", "Redis", "LangGraph"],
+            "VIEW REPO ↗",
         ),
         (
             "nerv",
@@ -217,6 +271,7 @@ def projects():
                 "Actionable skill-gap analysis",
             ],
             ["Next.js", "FastAPI", "Postgres", "Redis", "LangGraph"],
+            "OPEN LIVE APP ↗",
         ),
         (
             "tutor",
@@ -231,6 +286,7 @@ def projects():
                 "Retrieval-augmented generation",
             ],
             ["Python", "LLMs", "RAG", "Vector Search"],
+            "VIEW REPO ↗",
         ),
         (
             "tickets",
@@ -245,14 +301,15 @@ def projects():
                 "Test-driven backend architecture",
             ],
             ["TypeScript", "Express", "Postgres", "Prisma", "React"],
+            "EXPLORE CODE ↗",
         ),
     ]
-    for key, name, sub, badge, col, pts, stack in P:
+    for key, name, sub, badge, col, pts, stack, cta in P:
         b = f'<path d="M28 1 H462" class="flow" stroke="{col}" stroke-width="2.5" fill="none"/>'
+        b += f'<circle cx="466" cy="24" r="64" fill="none" stroke="{col}" stroke-opacity="0.06" stroke-width="1"/>'
         b += t(24, 44, name, 23, TXT, 800)
         b += t(24, 67, sub, 13.5, col, 600)
 
-        # Top-right status badge
         bw = len(badge) * 7.2 + 26
         bx = 466 - bw
         b += box(bx, 24, bw, 24, rx=12, stroke=col, fill="#08162c", extra='stroke-opacity="0.6"')
@@ -264,12 +321,13 @@ def projects():
 
         b += f'<line x1="24" y1="82" x2="466" y2="82" stroke="{LINE}" stroke-width="1"/>'
         for i, pt in enumerate(pts):
-            py = 106 + i * 25
+            py = 105 + i * 24
             b += f'<path d="M25 {py-4} l4 4 l-4 4" fill="none" stroke="{col}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>'
             b += t(38, py, pt, 13.5, DIM, 400)
 
-        b += pill_row(24, 206, stack, color=col, gap=7)
-        save(key, 490, 248, b, accent=col)
+        b += pill_row(24, 200, stack, color=col, gap=7)
+        b += t(466, 244, cta, 10, col, 700, MONO, 'text-anchor="end" letter-spacing="0.8"')
+        save(key, 490, 260, b, accent=col)
 
 
 def techstack():
@@ -286,8 +344,8 @@ def techstack():
         gy = 54 + (idx // 2) * 90
         b += box(gx, gy, 468, 78, rx=12, stroke=LINE_HI, fill="#08142a")
         b += f'<rect x="{gx}" y="{gy+14}" width="3" height="50" rx="1.5" fill="{col}"/>'
-        b += t(gx + 16, gy + 24, label, 11, col, 700, MONO, 'letter-spacing="1"')
-        # Wrap items cleanly into 1 row if fits, else 2 compact rows
+        b += f'<circle cx="{gx+22}" cy="{gy+20}" r="3.5" fill="{col}"/>'
+        b += t(gx + 34, gy + 24, label, 11, col, 700, MONO, 'letter-spacing="1"')
         cx = gx + 16
         cy = gy + 37
         for item in items:
@@ -323,7 +381,7 @@ def is_placeholder(path):
     if not path.exists():
         return True
     txt = path.read_text(encoding="utf-8", errors="ignore")
-    return "Run the profile workflow" in txt or "Appears after the first workflow run" in txt
+    return "Run the profile workflow" in txt or "Appears after the first workflow run" in txt or "Awaiting first GitHub Actions sync" in txt
 
 
 def pending(name, title, msg, w=490, h=220, accent=CY):
@@ -333,7 +391,7 @@ def pending(name, title, msg, w=490, h=220, accent=CY):
         b += box(24, 62, w - 48, h - 86, rx=12, stroke=LINE, fill="#071225")
         b += f'<circle cx="44" cy="96" r="4.5" fill="{accent}" class="pulse"/>'
         b += t(58, 100, msg, 13, DIM)
-        b += t(44, 132, "Workflow: .github/workflows/profile.yml (runs every 12h)", 11.5, MUTED, 400, MONO)
+        b += t(44, 132, "Workflow: .github/workflows/profile.yml (auto-syncs every 12h)", 11.5, MUTED, 400, MONO)
         save(name, w, h, b, accent=accent)
 
 
@@ -362,7 +420,6 @@ def streak_card(cur, best, active_days, best_day):
     b = t(24, 36, "CONTRIBUTION STREAK", 14, EM, 700, MONO, 'letter-spacing="1.2"')
     p_svg, _ = pill(374, 18, "GITHUB", color=EM, h=22, size=10)
     b += p_svg
-    # Left circular gauge for current streak
     cx, cy, r = 104, 130, 52
     circ = 2 * 3.14159 * r
     pct = min(1.0, max(0.08, cur / max(best, 30, 1)))
@@ -376,7 +433,6 @@ def streak_card(cur, best, active_days, best_day):
     b += t(cx, cy + 4, f"{cur}d", 26, TXT, 800, MONO, 'text-anchor="middle"')
     b += t(cx, cy + 22, "CURRENT", 9.5, EM, 700, MONO, 'text-anchor="middle" letter-spacing="1"')
 
-    # Right metric tiles
     tiles = [
         ("LONGEST STREAK", f"{best} days", GD),
         ("ACTIVE DAYS (1Y)", f"{active_days} days", CY),
@@ -401,7 +457,6 @@ def chart(name, title, vals, floor=0, accent=CY):
             for i, v in enumerate(vals)
         ]
         pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in coords)
-        # Gridlines
         for frac in (0.0, 0.5, 1.0):
             gy = 196 - frac * 130
             b += f'<line x1="36" y1="{gy:.1f}" x2="964" y2="{gy:.1f}" stroke="{LINE}" stroke-dasharray="4 6" stroke-width="1"/>'
@@ -455,7 +510,6 @@ def github(user, token):
     top = sorted(L.items(), key=lambda x: -x[1])[:6]
     total = sum(L.values()) or 1
     b = t(24, 36, "MOST USED LANGUAGES", 14, GD, 700, MONO, 'letter-spacing="1.2"')
-    # Stacked summary bar
     sx = 24
     bar_w = 442
     for (n, col), s in top:
@@ -491,6 +545,7 @@ def leetcode(user):
 
 
 hero()
+social_cards()
 achievements()
 projects()
 techstack()

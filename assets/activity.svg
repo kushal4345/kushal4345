@@ -3,29 +3,34 @@
     <stop offset="0%" stop-color="#030712"/>
     <stop offset="100%" stop-color="#071226"/>
   </linearGradient>
+  <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#ffffff"/>
+    <stop offset="65%" stop-color="#e0f2fe"/>
+    <stop offset="100%" stop-color="#38bdf8"/>
+  </linearGradient>
   <radialGradient id="orbA" cx="85%" cy="15%" r="55%">
-    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.18"/>
     <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="orbB" cx="12%" cy="88%" r="48%">
-    <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.12"/>
+    <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.13"/>
     <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
   </radialGradient>
   <linearGradient id="topBeam" x1="0%" y1="0%" x2="100%" y2="0%">
     <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
-    <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.9"/>
+    <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95"/>
     <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
   </linearGradient>
   <linearGradient id="areaGrad" x1="0%" y1="0%" x2="0%" y2="100%">
-    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.42"/>
+    <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
     <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02"/>
   </linearGradient>
   <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
-    <circle cx="1.5" cy="1.5" r="1" fill="#1e3a5f" fill-opacity="0.45"/>
+    <circle cx="1.5" cy="1.5" r="1" fill="#1e3a5f" fill-opacity="0.48"/>
   </pattern>
   <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
     <feGaussianBlur stdDeviation="3.5" result="blur"/>
     <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
   </filter>
   <clipPath id="cardClip"><rect x="0.5" y="0.5" width="999" height="229" rx="16"/></clipPath>
-</defs><style>.flow{stroke-dasharray:7 9;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-16}}.pulse{animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}.beam{stroke-dasharray:120 500;animation:beam 4.5s ease-in-out infinite}@keyframes beam{0%{stroke-dashoffset:200}100%{stroke-dashoffset:-420}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><g clip-path="url(#cardClip)"><rect width="1000" height="230" fill="url(#bgGrad)"/><rect width="1000" height="230" fill="url(#dotGrid)"/><rect width="1000" height="230" fill="url(#orbA)"/><rect width="1000" height="230" fill="url(#orbB)"/><rect x="0" y="0" width="1000" height="2" fill="url(#topBeam)"/></g><rect x="0.5" y="0.5" width="999" height="229" rx="16" fill="none" stroke="#24477a" stroke-width="1"/><text x="24" y="34" font-size="14" fill="#38bdf8" font-weight="700" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" letter-spacing="1.2">CONTRIBUTION ACTIVITY · WEEKLY</text><line x1="36" y1="196.0" x2="964" y2="196.0" stroke="#162b4d" stroke-dasharray="4 6" stroke-width="1"/><line x1="36" y1="131.0" x2="964" y2="131.0" stroke="#162b4d" stroke-dasharray="4 6" stroke-width="1"/><line x1="36" y1="66.0" x2="964" y2="66.0" stroke="#162b4d" stroke-dasharray="4 6" stroke-width="1"/><polygon points="36,196 36.0,186.0 53.8,191.0 71.7,196.0 89.5,196.0 107.4,196.0 125.2,196.0 143.1,196.0 160.9,191.0 178.8,196.0 196.6,116.0 214.5,166.0 232.3,186.0 250.2,191.0 268.0,181.0 285.8,196.0 303.7,191.0 321.5,186.0 339.4,196.0 357.2,196.0 375.1,196.0 392.9,196.0 410.8,196.0 428.6,196.0 446.5,176.0 464.3,196.0 482.2,186.0 500.0,196.0 517.8,186.0 535.7,196.0 553.5,196.0 571.4,196.0 589.2,196.0 607.1,156.0 624.9,171.0 642.8,131.0 660.6,136.0 678.5,191.0 696.3,176.0 714.2,196.0 732.0,191.0 749.8,196.0 767.7,191.0 785.5,191.0 803.4,156.0 821.2,151.0 839.1,196.0 856.9,196.0 874.8,196.0 892.6,191.0 910.5,196.0 928.3,186.0 946.2,161.0 964.0,66.0 964,196" fill="url(#areaGrad)"/><polyline points="36.0,186.0 53.8,191.0 71.7,196.0 89.5,196.0 107.4,196.0 125.2,196.0 143.1,196.0 160.9,191.0 178.8,196.0 196.6,116.0 214.5,166.0 232.3,186.0 250.2,191.0 268.0,181.0 285.8,196.0 303.7,191.0 321.5,186.0 339.4,196.0 357.2,196.0 375.1,196.0 392.9,196.0 410.8,196.0 428.6,196.0 446.5,176.0 464.3,196.0 482.2,186.0 500.0,196.0 517.8,186.0 535.7,196.0 553.5,196.0 571.4,196.0 589.2,196.0 607.1,156.0 624.9,171.0 642.8,131.0 660.6,136.0 678.5,191.0 696.3,176.0 714.2,196.0 732.0,191.0 749.8,196.0 767.7,191.0 785.5,191.0 803.4,156.0 821.2,151.0 839.1,196.0 856.9,196.0 874.8,196.0 892.6,191.0 910.5,196.0 928.3,186.0 946.2,161.0 964.0,66.0" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="964.0" cy="66.0" r="5" fill="#38bdf8" filter="url(#glow)" class="pulse"/><text x="964" y="34" font-size="11.5" fill="#94a3b8" font-weight="600" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" text-anchor="end">PEAK 26  ·  TOTAL 142</text></svg>
+</defs><style>.flow{stroke-dasharray:7 9;animation:flow 1.2s linear infinite}@keyframes flow{to{stroke-dashoffset:-16}}.pulse{animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><g clip-path="url(#cardClip)"><rect width="1000" height="230" fill="url(#bgGrad)"/><rect width="1000" height="230" fill="url(#dotGrid)"/><rect width="1000" height="230" fill="url(#orbA)"/><rect width="1000" height="230" fill="url(#orbB)"/><rect x="0" y="0" width="1000" height="2" fill="url(#topBeam)"/></g><rect x="0.5" y="0.5" width="999" height="229" rx="16" fill="none" stroke="#24477a" stroke-width="1"/><text x="24" y="40" font-size="16" fill="#38bdf8" font-weight="700" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" >Contribution Activity · Weekly</text><rect x="24" y="62" width="952" height="144" rx="12" fill="#071225" stroke="#162b4d" /><circle cx="44" cy="96" r="4.5" fill="#38bdf8" class="pulse"/><text x="58" y="100" font-size="13" fill="#94a3b8" font-weight="400" font-family="'Segoe UI',Ubuntu,-apple-system,BlinkMacSystemFont,Arial,sans-serif" >Awaiting first GitHub Actions sync.</text><text x="44" y="132" font-size="11.5" fill="#64748b" font-weight="400" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" >Workflow: .github/workflows/profile.yml (auto-syncs every 12h)</text></svg>
