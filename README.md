@@ -27,7 +27,9 @@ I'm a Computer Science undergraduate who likes knowing how systems work undernea
 
 <br>
 
-<a href="https://nerv-theta.vercel.app/"><b>Try NERV AI Live</b></a> · <a href="https://github.com/kushal4345/NERV-Ai-interviewer-">NERV Source</a> · <a href="https://github.com/kushal4345/Ai-Devops-Agent">AutoOps AI Source</a>
+<a href="https://nerv-theta.vercel.app/"><img src="./assets/btn_nerv_live.svg" alt="Try NERV AI Live" height="38"></a>
+<a href="https://github.com/kushal4345/NERV-Ai-interviewer-"><img src="./assets/btn_nerv_src.svg" alt="NERV AI Source" height="38"></a>
+<a href="https://github.com/kushal4345/Ai-Devops-Agent"><img src="./assets/btn_autoops_src.svg" alt="AutoOps Source" height="38"></a>
 
 </div>
 
@@ -55,6 +57,8 @@ I'm a Computer Science undergraduate who likes knowing how systems work undernea
 
 <div align="center">
 
-<!--lc--><!--/lc--><a href="https://kushal-sharma-portfolio.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/kushal-sharma-67378a279">LinkedIn</a> · <a href="https://x.com/byte_beat4345">X</a>
+<!--lc--><!--/lc--><a href="https://kushal-sharma-portfolio.vercel.app/"><img src="./assets/badge_portfolio.svg" alt="Portfolio" height="38"></a>
+<a href="https://www.linkedin.com/in/kushal-sharma-67378a279"><img src="./assets/badge_linkedin.svg" alt="LinkedIn" height="38"></a>
+<a href="https://x.com/byte_beat4345"><img src="./assets/badge_x.svg" alt="X / Twitter" height="38"></a>
 
 </div>
