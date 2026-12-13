@@ -580,8 +580,50 @@ def action_buttons():
     make_btn("badge_x", "X / Twitter", VI, x_icon, w=162)
 
 
+def about_card():
+    b = f'<rect x="24" y="20" width="4" height="84" rx="2" fill="{CY}" filter="url(#glow)"/>'
+    b += t(44, 34, "// 00 · ENGINEERING PHILOSOPHY", 11, CY, 700, MONO, 'letter-spacing="1.4"')
+    b += t(974, 34, "LEARN BY BUILDING  ·  SYSTEMS FIRST", 10.5, MUTED, 600, MONO, 'text-anchor="end" letter-spacing="1"')
+    # Highlighted rich summary using tspan
+    b += (
+        f'<text x="44" y="64" font-size="16" fill="{TXT}" font-weight="500" font-family="{SANS}">'
+        f'CS undergraduate obsessed with how systems work underneath: '
+        f'<tspan fill="{CY}" font-weight="700">APIs</tspan>, '
+        f'<tspan fill="{EM}" font-weight="700">databases</tspan>, '
+        f'<tspan fill="{GD}" font-weight="700">concurrency</tspan>, and where '
+        f'<tspan fill="{VI}" font-weight="700">AI</tspan> genuinely'
+        f'</text>'
+    )
+    b += (
+        f'<text x="44" y="92" font-size="16" fill="{DIM}" font-weight="400" font-family="{SANS}">'
+        f'makes an application smarter. I learn by building — currently open to '
+        f'<tspan fill="{TXT}" font-weight="700">software engineering opportunities</tspan>.'
+        f'<tspan fill="{CY}" font-family="{MONO}" font-weight="700" class="pulse"> _</tspan>'
+        f'</text>'
+    )
+    save("about", 1000, 124, b, accent=CY)
+
+
+def section_headers():
+    headers = [
+        ("hdr_projects", "01", "FEATURED PROJECTS", "PRODUCTION SYSTEMS & AI AGENTS", CY),
+        ("hdr_stack", "02", "ENGINEERING STACK", "LANGUAGES · DATA · AI · CLOUD", VI),
+        ("hdr_telemetry", "03", "CODING TELEMETRY & FOCUS", "LIVE GITHUB ACTIVITY & STREAKS", EM),
+    ]
+    for name, num, title, sub, col in headers:
+        b = box(14, 12, 40, 28, rx=8, stroke=col, fill="#08162c", extra='stroke-opacity="0.7"')
+        b += t(34, 31, num, 13, col, 800, MONO, 'text-anchor="middle"')
+        b += t(68, 32, title, 19, TXT, 800, SANS, 'letter-spacing="1.6"')
+        b += f'<line x1="420" y1="26" x2="730" y2="26" stroke="{col}" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="5 6"/>'
+        b += f'<circle cx="734" cy="26" r="3" fill="{col}" class="pulse"/>'
+        b += t(984, 30, sub, 10.5, col, 700, MONO, 'text-anchor="end" letter-spacing="1.1"')
+        save(name, 1000, 52, b, accent=col, grid=False)
+
+
 hero()
 social_cards()
+about_card()
+section_headers()
 achievements()
 projects()
 action_buttons()

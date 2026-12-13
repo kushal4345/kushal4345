@@ -14,9 +14,11 @@
 
 </div>
 
-I'm a Computer Science undergraduate who likes knowing how systems work underneath: APIs, databases, concurrency, and where AI genuinely makes an application smarter. I learn by building, and I'm open to software engineering opportunities.
+<img src="./assets/about.svg" alt="CS undergraduate obsessed with APIs, databases, concurrency, and AI — open to software engineering opportunities" width="100%">
 
-## Featured Projects
+<br><br>
+
+<img src="./assets/hdr_projects.svg" alt="01 Featured Projects" width="100%">
 
 <div align="center">
 
@@ -33,7 +35,7 @@ I'm a Computer Science undergraduate who likes knowing how systems work undernea
 
 </div>
 
-## Engineering Stack
+<img src="./assets/hdr_stack.svg" alt="02 Engineering Stack" width="100%">
 
 <div align="center">
 
@@ -41,7 +43,7 @@ I'm a Computer Science undergraduate who likes knowing how systems work undernea
 
 </div>
 
-## Coding Telemetry & Focus
+<img src="./assets/hdr_telemetry.svg" alt="03 Coding Telemetry and Focus" width="100%">
 
 <div align="center">
 
